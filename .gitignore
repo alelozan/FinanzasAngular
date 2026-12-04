@@ -44,3 +44,6 @@ Thumbs.db
 # opencode tooling
 /.agents/
 /skills-lock.json
+
+# SQL migrations and seed (esquema de BD no expuesto públicamente)
+*.sql

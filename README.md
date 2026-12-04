@@ -30,11 +30,11 @@ Puedes probar la aplicación sin instalar nada:
 
 | | |
 |---|---|
-| **URL** | `[https://ale-finanzas.netlify.app/]`  |
+| **URL** | [ale-finanzas.netlify.app](https://ale-finanzas.netlify.app) |
 | **Usuario demo** | `demo@finanzaspro.app` |
 | **Contraseña** | `Demo1234!` |
 
-> 💡 La cuenta demo incluye datos de ejemplo (cuentas, categorías, movimientos, conciliaciones, presupuestos y metas). Si la cuenta no está poblada, ejecuta el script [`supabase/seed_demo.sql`](supabase/seed_demo.sql) en el SQL Editor de Supabase.
+> 💡 La cuenta demo incluye datos de ejemplo (cuentas, categorías, movimientos, conciliaciones, presupuestos y metas).
 
 También puedes crear tu propia cuenta desde la pantalla de **Registro** en segundos.
 
@@ -176,7 +176,7 @@ export const environment = {
   supabaseKey: 'TU_PUBLISHABLE_KEY'
 };
 ```
-> Para activar todas las funcionalidades (cuentas compartidas, conciliaciones, apartados, metas, categorizaciones inteligentes), ejecuta también las migraciones `migration_*.sql` incluidas en el repositorio.
+4. Configura el esquema de base de datos en tu proyecto de Supabase (tablas, políticas de seguridad RLS y funciones).
 
 ### 3. Arrancar el servidor de desarrollo
 
@@ -184,7 +184,7 @@ export const environment = {
 npm start
 ```
 
-Abre `http://localhost:4200/` y registra una cuenta. Si quieres ver la app con datos de ejemplo, ejecuta [`supabase/seed_demo.sql`](supabase/seed_demo.sql) y entra con `demo@finanzaspro.app` / `Demo1234!`.
+Abre `http://localhost:4200/` y registra una cuenta.
 
 ---
 
